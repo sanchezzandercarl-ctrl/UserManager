@@ -26,7 +26,7 @@ namespace UserManager
         }
         public List<UserModel> GetAll()
         {
-            return _connection.Table<UserModel>().ToList();
+            return _connection.Table<UserModel>().ToList(); 
         }
     }
 }
