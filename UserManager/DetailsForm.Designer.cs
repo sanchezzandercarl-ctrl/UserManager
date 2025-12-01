@@ -158,6 +158,7 @@
             Controls.Add(label1);
             Name = "DetailsForm";
             Text = "DetailsForm";
+            Load += DetailsForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }

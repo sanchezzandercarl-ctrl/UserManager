@@ -81,6 +81,7 @@
             button1.TabIndex = 8;
             button1.Text = "Details";
             button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click;
             // 
             // btnRefresh
             // 

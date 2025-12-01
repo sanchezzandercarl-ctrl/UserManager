@@ -21,5 +21,10 @@ namespace UserManager
         {
 
         }
+
+        private void DetailsForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

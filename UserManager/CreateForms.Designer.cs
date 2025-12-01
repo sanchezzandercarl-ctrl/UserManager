@@ -136,6 +136,7 @@
             Controls.Add(txtEmail);
             Name = "CreateForms";
             Text = "Form1";
+            Load += CreateForms_Load;
             ResumeLayout(false);
             PerformLayout();
         }

@@ -18,7 +18,7 @@ namespace UserManager
             bool isInvalidInput = string.IsNullOrWhiteSpace(email)
                     || string.IsNullOrWhiteSpace(username)
                     || string.IsNullOrWhiteSpace(password);
-            if (isInvalidInput)    
+            if (isInvalidInput)
             {
                 MessageBox.Show("All fields are required.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
@@ -37,7 +37,12 @@ namespace UserManager
                     this.Close();
                 }
             }
-            
+
+        }
+
+        private void CreateForms_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
